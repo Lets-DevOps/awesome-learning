@@ -114,6 +114,7 @@
 - [ ] [AWS Shell](https://github.com/awslabs/aws-shell)
 - [ ] [AWS Inspector - Security](http://theremotelab.com/blog/aws-inspector-introduction/)
 - [ ] [AWS VPC - Fundamentals](http://theremotelab.com/blog/aws-vpc-concepts/)
+- [ ] [Certopolis - Free practice questions for AWS certification exams (DevOps Engineer Professional, CloudOps Engineer Associate, Solutions Architect and more), played as a town-building game](https://certopolis.com/?src=awesome-devops-learning)
 
 
 ## Scalability
