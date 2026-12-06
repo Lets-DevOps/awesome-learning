@@ -161,6 +161,7 @@
 - [ ] [Streisand - sets up a brand new server running a wide variety of anti-censorship software](https://github.com/jlund/streisand)
 - [ ] [Install, configure and automatically renew Let's Encrypt SSL certificate](https://vincent.composieux.fr/article/install-configure-and-automatically-renew-let-s-encrypt-ssl-certificate)
 - [ ] [Security Guide: How to Protect Your Infrastructure Against the Basic Attacker](http://blog.mailgun.com/security-guide-basic-infrastructure-security/)
+- [ ] [HashiCorp Releases and Checksums MCP - zero-key MCP server for checking official HashiCorp release versions and SHA256 checksums](https://github.com/theluckystrike/hashicorp-releases-security-mcp)
 
 ## Languages:
 
