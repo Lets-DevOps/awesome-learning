@@ -47,6 +47,7 @@
 - [ ] [Communication and Collaboration across teams](http://theremotelab.com/blog/slack+trello/)
 - [ ] [5 Expert Recommendations when Hiring a DevOps Engineer](http://blog.flux7.com/5-expert-recommendations-when-hiring-a-devops-engineer)
 - [ ] [16 DevOps Best Practices Every Developer Should Know](https://spacelift.io/blog/devops-best-practices)
+- [ ] [Ultimate DevOps Guide](https://github.com/mchittineni/ultimate-devops-guide) - Free, MIT-licensed set of 800+ DevOps, SRE and cloud interview questions with short answers, in-depth explanations and runnable examples.
 
 ## Source Code Management
 
