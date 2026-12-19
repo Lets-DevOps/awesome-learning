@@ -131,7 +131,6 @@
 
 - [ ] [Decisions needed to run Docker in Production](http://blog.cloud66.com/9-crtitical-decisions-needed-to-run-docker-in-production/)
 - [ ] [LXC Introduction](https://linuxcontainers.org/lxc/introduction/)
-- [ ] [Dockerfile for beginners](theremotelab.com/blog/dockerfile-for-beginners/)
 - [ ] [Docker - Intermediate and Dangling Images](http://theremotelab.com/blog/intermediate-dangling-docker-images/)
 - [ ] [Learn the Kubernetes Key Concepts in 10 Minutes](http://omerio.com/2015/12/18/learn-the-kubernetes-key-concepts-in-10-minutes/)
 - [ ] [Version control your development databases in docker](https://github.com/ClusterHQ/dvol)
