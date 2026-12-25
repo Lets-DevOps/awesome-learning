@@ -47,6 +47,7 @@
 - [ ] [Communication and Collaboration across teams](http://theremotelab.com/blog/slack+trello/)
 - [ ] [5 Expert Recommendations when Hiring a DevOps Engineer](http://blog.flux7.com/5-expert-recommendations-when-hiring-a-devops-engineer)
 - [ ] [16 DevOps Best Practices Every Developer Should Know](https://spacelift.io/blog/devops-best-practices)
+- [ ] [CareerGrip DevOps interview question bank](https://careergrip.tomorrowtools.dev/questionbank) - Free interview questions with model answers on Kubernetes, Terraform, Jenkins, AWS and more, no account needed.
 
 ## Source Code Management
 
