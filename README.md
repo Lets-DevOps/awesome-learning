@@ -103,6 +103,8 @@
 
 ## Logging:
 
+- [ ] [LogBrew](https://logbrew.co) - Error tracking, structured logging, OpenTelemetry distributed tracing, and application monitoring with MIT SDKs and CLI, a hosted MCP server for AI coding agents, and a generous free tier, no card needed.
+
 ## IAAS Providers:
 
 ### AWS:
