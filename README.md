@@ -145,6 +145,7 @@
 - [ ] [Docker and 12FA -  A perfect Couple](https://medium.com/@kelseyhightower/12-fractured-apps-1080c73d481c#.ex6xwlqy2)
 - [ ] [Kubernetes Tutorial for Beginners – Basic Concepts and Examples](https://spacelift.io/blog/kubernetes-tutorial)
 - [ ] [Docker and Kubernetes terminal simulators](https://devops-daily.com/games) - Practice real docker and kubectl commands in the browser, no cluster needed.
+- [ ] [compose-check](https://github.com/motsell/compose-check) - Zero-dependency MIT Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for persistent volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a validator or vulnerability scanner).
 
 ## Microservices:
 
